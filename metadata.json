@@ -1,0 +1,5 @@
+{
+  "name": "Trip Auto Pilot",
+  "description": "Autonomous AI-powered trip planner with real-time search and maps integration.",
+  "requestFramePermissions": ["geolocation"]
+}
